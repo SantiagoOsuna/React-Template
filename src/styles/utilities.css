@@ -1,0 +1,15 @@
+.container-page {
+
+  max-width: 1280px;
+
+  margin: auto;
+
+  padding: 1.5rem;
+}
+
+.section {
+
+  margin-top: 3rem;
+
+  margin-bottom: 3rem;
+}
